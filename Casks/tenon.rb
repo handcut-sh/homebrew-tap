@@ -1,6 +1,6 @@
 cask "tenon" do
-  version "0.22.0"
-  sha256 "939c44cdaf425dbb32aef5a23d159cff2f96df494f37eb10fb491ca4250f02f8"
+  version "0.22.1"
+  sha256 "e67fafbe0776464fb9bbe9d8d3ac1761f4432af4fe0eb96cc44ad839bd19c99f"
 
   url "https://github.com/handcut-sh/tenon/releases/download/v#{version}/tenon-#{version}-macos-universal.dmg"
   name "Tenon"
